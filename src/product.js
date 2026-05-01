@@ -1,0 +1,48 @@
+const products = [
+  {
+    id: 1,
+    name: "Wireless Headphones",
+    price: 99,
+    originalPrice: 149,
+    description: "Noise cancellation active, autonomie 30h, son Hi-Fi.",
+    image: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400",
+    badge: "Best Seller",
+    badgeVariant: "success",
+    stock: 24,
+  },
+  {
+    id: 2,
+    name: "Bluetooth Speaker",
+    price: 59,
+    originalPrice: 89,
+    description: "Son 360°, résistant à l'eau IPX7, 12h d'autonomie.",
+    image: "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=400",
+    badge: "Nouveau",
+    badgeVariant: "primary",
+    stock: 41,
+  },
+  {
+    id: 3,
+    name: "Studio Microphone",
+    price: 79,
+    originalPrice: 119,
+    description: "Microphone cardioïde USB-C, parfait pour le streaming.",
+    image: "https://images.unsplash.com/photo-1590602847861-f357a9332bbc?w=400",
+    badge: "-30%",
+    badgeVariant: "warning",
+    stock: 12,
+  },
+  {
+    id: 4,
+    name: "Earbuds Pro",
+    price: 45,
+    originalPrice: 69,
+    description: "ANC actif, 8h + 32h avec boîtier de charge.",
+    image: "https://images.unsplash.com/photo-1600294037681-c80b4cb5b434?w=400",
+    badge: "Promo",
+    badgeVariant: "danger",
+    stock: 67,
+  },
+];
+
+export default products;
